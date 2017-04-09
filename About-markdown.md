@@ -4,4 +4,4 @@ Markdown的文本样式如下：
 
 ![](https://github.com/Steve-Zhao/pragmatic_thinking_and_learning/blob/master/imgs/md_style.png)
 
-[Markdown语法说明][http://wowubuntu.com/markdown/#list]
+[Markdown语法说明](http://wowubuntu.com/markdown/#list)
