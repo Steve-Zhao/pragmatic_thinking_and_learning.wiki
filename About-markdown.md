@@ -2,4 +2,4 @@ Markdown是一种轻量级的「标记语言」，它的优点很多，目前也
 
 Markdown的文本样式如下：
 
-![](https://github.com/Steve-Zhao/pragmatic_thinking_and_learning/blob/master/img/md_style.png)
+![](https://github.com/Steve-Zhao/pragmatic_thinking_and_learning/blob/master/imgs/md_style.png)
