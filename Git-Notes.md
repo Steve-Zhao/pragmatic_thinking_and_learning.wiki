@@ -9,7 +9,7 @@
 * 查看当前状态：git status
 * 提交修改到版本库：git add file... || git add . || git commit -m "comment" || git commit -a -m "comment" file...
 * 比较不同版本的区别：git diff ver1 ver2
-* >--代表工作区或者缓存区中的版本，HEAD，HEAD^代表版本库中的最新和倒数第二新的版本
+    * >--代表工作区或者缓存区中的版本，HEAD，HEAD^代表版本库中的最新和倒数第二新的版本
 * 丢弃工作区的修改：git checkout -- file
 * 将缓存区的修改回退到工作区：git reset HEAD file
 * 将工作区和缓存区的修改都清空：git reset --hard HEAD
