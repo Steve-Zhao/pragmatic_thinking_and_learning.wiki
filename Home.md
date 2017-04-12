@@ -1,1 +1,1 @@
-[About markdown(*.md)](https://github.com/Steve-Zhao/pragmatic_thinking_and_learning/wiki/About-markdown)
+[About Markdown(*.md)](https://github.com/Steve-Zhao/pragmatic_thinking_and_learning/wiki/About-Markdown)
