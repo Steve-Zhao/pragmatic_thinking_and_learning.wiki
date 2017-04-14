@@ -3,6 +3,7 @@
 * 创建分支简单高效，鼓励大量使用分支
 #### Git的工作模式是：首先在工作区进行修改，然后提交到版本库的缓存区，最后进入本地版本库，如果需要，可以推送到远程版本库
 #### Git是将版本库看作一个整体，所以回退的话也是对整个版本库回退，不存在单个文件的版本问题，所以需要大量创建分支，比如一个小feature一个分支，一个bug修改一个分支
+#### Git的每一个版本都是一长串sha1算出来的16进制数，是分布式为了避免不同版本库的冲突，使用时只要用前面的不产生歧义的几位就够了
 #### Git常用的命令：
 * 获取在线帮助：git help command
 * 创建版本库：git init
@@ -16,3 +17,9 @@
 * 删除文件需要先工作区rm，然后缓存区删除：git rm，最后提交：git commit -m "comment"
 * 恢复已经删除的文件只需要回退到删除前的版本即可，如果刚刚删除，就用：git reset --hard HEAD^ 
 * 查看修改日志：git log || git log --pretty=oneline || git log --pretty=online file
+* 查看已经回退了部分的日志：git reflog
+* 将远程库拉回来用：git clone 远程库的url
+    * >如果不使用-o来指定远程库名字，远程库使用默认名origin
+* 关联远程库用：git remote add origin 远程库的url，
+    * >这时远程库被命名为origin，这是一个习惯名字，也可以使用其他任意名字，也可以使用git remote rename来改名字
+* 取消远程库的关联：git remote remove origin
