@@ -5,6 +5,8 @@
 #### Git是将版本库看作一个整体，所以回退的话也是对整个版本库回退，不存在单个文件的版本问题，所以需要大量创建分支，比如一个小feature一个分支，一个bug修改一个分支
 #### Git的每一个版本都是一长串sha1算出来的16进制数，是分布式为了避免不同版本库的冲突，使用时只要用前面的不产生歧义的几位就够了
 #### Git的标签就是commit的别名，是一个指向commit的指针，目的是便于记忆和沟通
+#### Git的ignore文件放在repo的根目录下，名为.gitignore，也可以加入版本库
+#### Git的用户配置文件位于~/.gitconfig，该配置适用于用户的所有库，通过git config --global alias创建的别名就在这个配置文件里。Git的库配置文件位于repo根目录下的.git/config
 #### Git常用的命令：
 * 获取在线帮助：git help command
 * 创建版本库：git init
@@ -40,6 +42,8 @@
 * 如果本地和远程分支已经一致，则简单使用如下命令来推和拉：git push || git pull
 * 创建标签：git tag v1.0 <commit_id>，如果不制定commit_id，默认是HEAD
 * 创建带有信息的标签：git tag -a v1.0 -m "This is for version 1.0" <commit_id>
-* 删除标签：git tag -d v1.0
+* 删除本地标签：git tag -d v1.0
 * 查看所有的标签：git tag
 * 查看某个标签的信息：git show v1.0
+* 将标签推送到远程：git push origin v1.0 || git push origin --tags
+* 删除远程标签：git push origin :refs/tags/v1.0
