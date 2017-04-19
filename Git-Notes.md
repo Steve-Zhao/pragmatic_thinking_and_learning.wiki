@@ -4,6 +4,7 @@
 #### Git的工作模式是：首先在工作区进行修改，然后提交到版本库的缓存区，最后进入本地版本库，如果需要，可以推送到远程版本库
 #### Git是将版本库看作一个整体，所以回退的话也是对整个版本库回退，不存在单个文件的版本问题，所以需要大量创建分支，比如一个小feature一个分支，一个bug修改一个分支
 #### Git的每一个版本都是一长串sha1算出来的16进制数，是分布式为了避免不同版本库的冲突，使用时只要用前面的不产生歧义的几位就够了
+#### Git的标签就是commit的别名，是一个指向commit的指针，目的是便于记忆和沟通
 #### Git常用的命令：
 * 获取在线帮助：git help command
 * 创建版本库：git init
@@ -37,3 +38,8 @@
 * 将远程某个分支拉到本地：git checkout -b feature1 origin/feature1
 * 将本地分支推送到远程，若此时远程还没有这个分支：git push --set-upstream origin feature1
 * 如果本地和远程分支已经一致，则简单使用如下命令来推和拉：git push || git pull
+* 创建标签：git tag v1.0 <commit_id>，如果不制定commit_id，默认是HEAD
+* 创建带有信息的标签：git tag -a v1.0 -m "This is for version 1.0" <commit_id>
+* 删除标签：git tag -d v1.0
+* 查看所有的标签：git tag
+* 查看某个标签的信息：git show v1.0
