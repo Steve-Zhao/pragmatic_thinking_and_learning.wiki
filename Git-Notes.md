@@ -46,4 +46,4 @@
 * 查看所有的标签：git tag
 * 查看某个标签的信息：git show v1.0
 * 将标签推送到远程：git push origin v1.0 || git push origin --tags
-* 删除远程标签：git push origin :refs/tags/v1.0
+* 删除远程标签：git push origin :refs/tags/v1.0，不需要现在本地删除，可以直接删除远程的标签
