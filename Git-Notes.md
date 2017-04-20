@@ -26,6 +26,7 @@
 * 关联远程库用：git remote add origin 远程库的url，
     * >这时远程库被命名为origin，这是一个习惯名字，也可以使用其他任意名字，也可以使用git remote rename来改名字
 * 取消远程库的关联：git remote remove origin
+* 查看远程库的信息：git remote -v
 * 查看当前分支情况：git branch
 * 创建并切换到新的分支：git checkout -b feature1
     * >这个命令相当于下面两个命令的组合：git branch feature1 \+ git checkout feature1
@@ -36,7 +37,6 @@
 * 查看分支合并情况用：git log --graph --pretty=online (--abbrev-commit)
 * 如果需要在git使用快速合并时不丢失分支合并信息，使用：git merge --no-ff -m "comment" feature1 (ff表示fast-forward)
 * 保存恢复工作现场的命令是：git stash || git stash list || git stash apply || git stash drop || git stash pop
-* 查看远程库的信息：git remote -v
 * 将远程某个分支拉到本地：git checkout -b feature1 origin/feature1
 * 将本地分支推送到远程，若此时远程还没有这个分支：git push --set-upstream origin feature1
 * 如果本地和远程分支已经一致，则简单使用如下命令来推和拉：git push || git pull
