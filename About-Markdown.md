@@ -4,6 +4,7 @@ Markdown是一种轻量级「标记语言」，优点很多，目前已被广泛
 
 GitHub使用的Markdown的文本样式如下：
 * 链接：\[Title\]\(URL\)
+* 图片链接：\!\[Title\]\(URL\)
 * 加粗：\*\***Bold**\*\*
 * 斜体：\**Italics*\*
 * 删除线：\~\~~~delete text~~\~\~
