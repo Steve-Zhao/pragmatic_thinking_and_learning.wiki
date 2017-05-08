@@ -1,0 +1,5 @@
+#### 私有仓库搭建遇到的坑：
+* 新的registry版本是v2，和v1有很大的区别，目前v2的api不支持search，而且直接访问/v2/返回的是空的json文件
+* 在Ubuntu上push镜像到registry时，会碰到错误"server gave HTTP response to HTTPS client"
+* > 参考 http://www.cnblogs.com/hobinly/p/6110624.html 添加/etc/docker/daemon.json可以解决该问题
+* 在Ubuntu上pull镜像没有问题，但是在rhel上pull又碰到"tls: oversized record received with length 20527"，也是v2 https的问题，但是用Ubuntu上的方法解决不了，通过修改/etc/init.d/docker，在start中加入参数"--insecure-registry registry_ip:5000"解决
