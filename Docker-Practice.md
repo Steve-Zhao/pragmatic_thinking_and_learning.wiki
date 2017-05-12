@@ -3,3 +3,11 @@
 * 在Ubuntu上push镜像到registry时，会碰到错误"server gave HTTP response to HTTPS client"
 * > 参考 http://www.cnblogs.com/hobinly/p/6110624.html 添加/etc/docker/daemon.json解决该问题
 * 在Ubuntu上pull镜像没有问题，但是在rhel上pull又碰到"tls: oversized record received with length 20527"，也是v2 https的问题，但是用Ubuntu上的方法解决不了，通过修改/etc/init.d/docker，在start中加入参数"--insecure-registry registry_ip:5000"解决
+
+#### systemd中修改dockerd启动参数
+* 直接修改/etc/default/docker不会生效，需要同时修改/lib/systemd/system/docker.service
+* > 将"ExecStart=/usr/bin/dockerd -H fd://" 改为 "ExecStart=/usr/bin/dockerd -H fd:// $DOCKER_OPTS"
+* > 下面添加一行: "EnvironmentFile=/etc/default/docker"
+* 然后 systemctl daemon-reload
+* 然后 systemctl restart docker.service
+* 以后就可以修改/etc/default/docker来修改启动参数了
