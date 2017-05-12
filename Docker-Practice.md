@@ -10,4 +10,6 @@
 * > 下面添加一行: "EnvironmentFile=/etc/default/docker"
 * 然后 systemctl daemon-reload
 * 然后 systemctl restart docker.service
-* 以后就可以修改/etc/default/docker来修改启动参数了
+* 以后就可以编辑/etc/default/docker来修改启动参数了
+
+#### dockerd启动参数加入"--icc=false"后，容器间通过建立link还是没有办法互相访问，原因尚不了解
