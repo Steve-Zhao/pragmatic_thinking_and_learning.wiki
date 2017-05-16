@@ -13,3 +13,5 @@
 * 以后就可以编辑/etc/default/docker来修改启动参数了
 
 #### dockerd启动参数加入"--icc=false"后，容器间通过建立link还是没有办法互相访问，iptables的rule没有修改，原因尚不了解
+
+#### 使用Supervisor来管理进程一节，按照书中直接用"deb http://archive.ubuntu.com/ubuntu precise main universe"会出现"Hash Sum Mismatch"，其实是因为连接源服务器太慢，需要修改源为"deb http://hk.archive.ubuntu.com/ubuntu precise main universe"
