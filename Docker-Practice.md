@@ -16,7 +16,7 @@
 
 #### 使用Supervisor来管理进程一节，按照书中直接用"deb http://archive.ubuntu.com/ubuntu precise main universe"会出现"Hash Sum Mismatch"，其实是因为连接源服务器太慢，需要修改源为"deb http://hk.archive.ubuntu.com/ubuntu precise main universe"
 
-#### 多台物理机上容器互联一节
+#### 多台物理机上容器互联
 * 在虚拟机上添加了一张网卡
 * 创建完br0后，通过brctl addbr br0来使其有效，在虚拟机里给br0指定的地址是10.220.131.186
 * 创建的docker容器的ip地址会从整个network里面从头分配，在我的虚拟机里，会从10.220.131.1开始分配
