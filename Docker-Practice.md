@@ -15,3 +15,9 @@
 #### dockerd启动参数加入"--icc=false"后，容器间通过建立link还是没有办法互相访问，iptables的rule没有修改，原因尚不了解
 
 #### 使用Supervisor来管理进程一节，按照书中直接用"deb http://archive.ubuntu.com/ubuntu precise main universe"会出现"Hash Sum Mismatch"，其实是因为连接源服务器太慢，需要修改源为"deb http://hk.archive.ubuntu.com/ubuntu precise main universe"
+
+#### 多台物理机上容器互联一节
+* 在虚拟机上添加了一张网卡
+* 创建完br0后，通过brctl addbr br0来使其有效，在虚拟机里给br0指定的地址是10.220.131.186
+* 创建的docker容器的ip地址会从整个network里面从头分配，在我的虚拟机里，会从10.220.131.1开始分配
+* 建好后，外部不能访问容器内的ip，容器间可以互相访问，不知道是防火墙的原因还是虚拟机的原因
