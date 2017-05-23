@@ -21,3 +21,6 @@
 * 创建完br0后，通过brctl addbr br0来使其有效，在虚拟机里给br0指定的地址是10.220.131.186
 * 创建的docker容器的ip地址会从整个network里面从头分配，在我的虚拟机里，会从10.220.131.1开始分配
 * 建好后，外部不能访问容器内的ip，容器也不能访问外部ip，容器间可以互相访问，不知道是防火墙的原因还是虚拟机的原因，参考了这个还是不行: http://www.cnblogs.com/huanxiyun/p/5623021.html
+
+#### 介绍docker底层实现的一些好文章"自己动手写docker"，链接在这里
+* https://yq.aliyun.com/articles/65145?spm=5176.100239.blogcont40494.78.DNpHlI
