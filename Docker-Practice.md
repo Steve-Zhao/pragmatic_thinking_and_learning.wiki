@@ -24,3 +24,7 @@
 
 #### 介绍docker底层实现的一组好文章"自己动手写docker"，链接在这里
 * https://yq.aliyun.com/articles/65145?spm=5176.100239.blogcont40494.78.DNpHlI
+
+#### 使用docker compose搭建Django时db没有ready，web就启动导致无法建立数据库连接
+* 解决方案在：https://docs.docker.com/compose/startup-order/
+* wait-for-it.sh的脚本在：https://github.com/vishnubob/wait-for-it
