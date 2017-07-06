@@ -33,8 +33,10 @@
     * >这个命令相当于下面两个命令的组合：git branch feature1 \+ git checkout feature1
 * 不同的分支间切换：git checkout master
 * 开发完成后需要merge回master分支：git merge feature1 (此时需要回到了master分支)
+* 将远程master的改动merge回本地分支：git merge orgin master
 * 删除分支：git branch -d feature1
 * 强行删除一个没有合并的分支用：git branch -D unneeded-feature1
+* 删除远程分支：git push origin :feature1
 * 查看分支合并情况用：git log --graph --pretty=online (--abbrev-commit)
 * 如果需要在git使用快速合并时不丢失分支合并信息，使用：git merge --no-ff -m "comment" feature1 (ff表示fast-forward)
 * 保存恢复工作现场的命令是：git stash || git stash list || git stash apply || git stash drop || git stash pop
